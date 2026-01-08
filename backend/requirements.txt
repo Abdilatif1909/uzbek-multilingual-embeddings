@@ -1,0 +1,12 @@
+torch
+transformers
+sentencepiece
+scikit-learn
+numpy
+pandas
+scipy
+fastapi
+uvicorn
+python-dotenv
+matplotlib
+seaborn

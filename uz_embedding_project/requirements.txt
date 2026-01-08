@@ -1,0 +1,9 @@
+fastapi>=0.95.0
+uvicorn[standard]>=0.20.0
+transformers>=4.30.0
+sentencepiece>=0.1.98
+gensim>=4.2.0
+torch>=2.0.0
+pydantic>=1.10.0
+python-multipart>=0.0.6
+aiofiles>=23.1.0
