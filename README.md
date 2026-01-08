@@ -125,18 +125,3 @@ Loyihada keltirilgan barcha tajribalar ochiq manbada taqdim etilgan bo‘lib, il
 Litsenziya
 
 Ushbu loyiha ilmiy va ta’limiy maqsadlarda foydalanish uchun ochiqdir.
-
----
-
-## ✅ ENDI NIMA QILAMIZ?
-
-1️⃣ Shu README’ni joylab **commit + push** qilamiz  
-2️⃣ GitHub sahifa **professional ko‘rinishga keladi**  
-3️⃣ Appendix’dagi GitHub havola **to‘liq oqlanadi**
-
-Agar xohlasangiz, keyingi bosqichda:
-- 🔹 README’ni **Scopus reviewerlar uchun qisqartirilgan variant** qilamiz  
-- 🔹 yoki **LICENSE** fayl qo‘shamiz  
-- 🔹 yoki **Cover Letter** yozamiz  
-
-
